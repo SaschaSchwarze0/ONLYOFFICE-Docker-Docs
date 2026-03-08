@@ -161,12 +161,12 @@ COPY --from=ds-service \
 COPY --from=ds-service \
     /var/www/$COMPANY_NAME/documentserver/server/FileConverter \
     /var/www/$COMPANY_NAME/documentserver/server/FileConverter
-COPY --from=ds-service \
-    /var/www/$COMPANY_NAME/documentserver/server/AdminPanel/server \
-    /var/www/$COMPANY_NAME/documentserver/server/AdminPanel/server
-COPY --chown=ds:ds --from=ds-service \
-    /var/www/$COMPANY_NAME/documentserver/server/AdminPanel/client \
-    /client
+#COPY --from=ds-service \
+#    /var/www/$COMPANY_NAME/documentserver/server/AdminPanel/server \
+#    /var/www/$COMPANY_NAME/documentserver/server/AdminPanel/server
+#COPY --chown=ds:ds --from=ds-service \
+#    /var/www/$COMPANY_NAME/documentserver/server/AdminPanel/client \
+#    /client
 COPY --from=ds-service \
     /var/www/$COMPANY_NAME/documentserver/server/info \
     /var/www/$COMPANY_NAME/documentserver/server/info
